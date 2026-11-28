@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **Something**
 
-- 👨‍💻 All of my projects are available at [nathanspackman.com](nathanspackman.com)
+- 👨‍💻 All of my projects are available at [nathanspackman.com](https://nathanspackman.com/)
 
 - 💬 Ask me about **Elixir or Auk**
 
