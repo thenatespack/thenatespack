@@ -1,13 +1,13 @@
 <h1 align="center">Hi 👋, I'm Nathan</h1>
 <h3 align="center">A passionate full stack developer from SLC, UT</h3>
 
-- 🔭 I’m currently working on **IsoStruct**
+- 🔭 I’m currently working on **Auk, Acro Game Engine,and More**
 
-- 🌱 I’m currently learning **Elixir**
+- 🌱 I’m currently learning **Something**
 
 - 👨‍💻 All of my projects are available at [nathanspackman.com](nathanspackman.com)
 
-- 💬 Ask me about **Elixir or PHP**
+- 💬 Ask me about **Elixir or Auk**
 
 - 📫 How to reach me **natespack@icloud.com**
 
